@@ -1,4 +1,4 @@
-# Analyzing the 2025 Eaton and Palisades Fires: Geospatial Analysis and Environmental Justice
+# Geospatial & Environmental Justice Analysis of the 2025 Eaton and Palisades Fires
 
 
 ![Source: Cal OES News](images/la_fire.jpg)
