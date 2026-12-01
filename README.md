@@ -1,4 +1,4 @@
-# Mapping the January 2021 Eaton and Palisades Fires
+# Analyzing the 2025 Eaton and Palisades Fires: Geospatial Analysis and Environmental Justice
 
 
 ![Source: Cal OES News](images/la_fire.jpg)
@@ -9,42 +9,76 @@
 
 ## About
 
-This repository is for Homework 4 for EDS 220: Working with Environmental Datasets. The analysis visualizes the Eaton and Palisades fires from January 2021 through both true and false imagery. To do so, it uses one Landsat dataset that was clipped to an area surrounding the fire perimeters and two other datasets containing the fire perimeters.
+This repository contains a geospatial analysis of the January 2025 Eaton and Palisades fires that uses false color imagery to visualize the burn scars and perimeters of the fires, and explores the socioeconomic spread of communities living in the fire areas.
+
+The analysis has two parts:
+
+1. **False Color Analysis**: True and false color image visualization of the fire scars and perimeters using Landsat 8 satellite imagery data
+2. **Environmental Justice Analysis**: Examining the socioeconomic characteristics of fire-affected communities using the CDC/ATSDR Environmental Justice Index 
 
 
-## Highlights of the Analysis
+**Highlights**
 
-* Exploring wildfire perimeter vector data with `pandas` and `geopandas`
-* Exploring and wrangling raster data stored in a netCDF file using `xarray` and `rioxarray`
+*False Color Analysis*:
+
 * Restoring CRS information to enable geospatial analysis
 * Creating and customizing true and false color image maps
 * Combining and mapping raster and vector data to visualize fire scars
 
+*Environmental Justice Analysis*:
+
+* Spatially joining datasets to find census tracts intersecting the fire perimeters
+* Geometric clipping to isolate census tracts within the fire perimeters
+* Plotting multiple datasets to visualize socioeconomic disparities across both fire areas
+* Analyzing environmental justice metrics to understand communities affected by the fires 
+
+
+This project was completed as part of EDS 220: Working with Environmental Datasets at the Bren School of Environmental Science & Management, UC Santa Barbara.
+
+## Repository Structure
+```
+eaton-palisades-fire-analysis
+│
+├── LICENSE
+├── README.md
+├── data/
+├── images
+│   ├── eaton_palisades_fire.png
+│   └── la_fire.jpg
+└── notebooks
+    ├── eji_analysis.ipynb
+    └── hwk4-task2-false-color-SIENKO.ipynb
+```
 
 ## Data
 
-**Fire Perimeter**
+**Fire Perimeter Data**
 
 The data was retrieved from the [County of Los Angeles Enterprise GIS](https://egis-lacounty.hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about), which was pulled from CAL FIRE's Historical Fire Perimeter Dataset. It was downloaded as two separate shapefiles, one for each fire.
 
-**Landsat**
+**Landsat 8 Data**
 
 The data was retrieved from the [Microsoft Planetary Computer data catalog](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) and clipped to an area surrounding the fire perimeters. This data should be used for visualization and educational purposes only, and was downloaded from the course's shared Google Drive.
 
 Neither of the datasets are included in this repository. The fire perimeter data is accessible through the link in the References section, and the Landsat data can be accessed through the EDS 220 course shared Google Drive.
 
-## Repository Structure
-```
-eds220-hwk4
-├── LICENSE
-├── README.md
-├── hwk4-task2-false-color-SIENKO.ipynb # Jupyter notebook for the analysis
-└── images
-    ├── eaton_palisades_fire.png # Final false color image map
-    └── la_fire.jpg # Image used in the README
-```
+**Environmental Justice Index (EJI) Data**
+
+The data was retrieved from the [Environmental Justice Index](https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html) (EJI) tool produced by the Centers for Disease Control and Prevention (CDC) and the Agency for Toxic Substances and Disease Registry (ATSDR). We use 2024 data specific to California. It measures the cumulative impacts of environmental burden on human health and health equity, and this analysis specifically focuses on the social vulnerability variables.
+
+## Package Dependencies
+
+The analysis requires the following packages:
+
+* `numpy` - Numerical operations
+* `pandas` - Data manipulation and analysis
+* `geopandas` - Vector geospatial data handling (shapefiles, geodatabases)
+* `matplotlib` - Data visualization and plotting
+* `xarray` - Multi-dimensional array handling and NetCDF file operations
 
 ## References
+
+Centers for Disease Control and Prevention, Agency for Toxic Substances and Disease Registry. (2024, December 2). *EJI data download*. https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html
 
 Los Angeles County. (2025). Palisades and Eaton dissolved fire perimeters (2025) [GIS dataset]. *Los Angeles County Enterprise GIS*. https://egis-lacounty.hub.arcgis.com/datasets/lacounty::palisades-and-eaton-dissolved-fire-perimeters-2025
 
