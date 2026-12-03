@@ -9,27 +9,28 @@
 
 ## About
 
-This repository contains a geospatial analysis of the January 2025 Eaton and Palisades fires that uses false color imagery to visualize the burn scars and perimeters of the fires, and explores the socioeconomic spread of communities living in the fire areas.
+This repository contains a geospatial analysis of the January 2025 Eaton and Palisades fires that uses false color imagery to visualize the burn scars and perimeters of the fires, and explores the sociodemographic spread of communities living in the fire areas.
 
 The analysis has two parts:
 
 1. **False Color Analysis**: True and false color image visualization of the fire scars and perimeters using Landsat 8 satellite imagery data
-2. **Environmental Justice Analysis**: Examining the socioeconomic characteristics of fire-affected communities using the CDC/ATSDR Environmental Justice Index 
+2. **Environmental Justice Analysis**: Examining the socioedemographic characteristics of fire-affected communities using the CDC/ATSDR Environmental Justice Index 
 
 
 **Highlights**
 
 *False Color Analysis*:
 
-* Restoring CRS information to enable geospatial analysis
-* Creating and customizing true and false color image maps
-* Combining and mapping raster and vector data to visualize fire scars
+* Exploring wildfire perimeter vector data with `pandas` and `geopandas`
+* Exploring and wrangling raster data stored in a netCDF file using `xarray` and `rioxarray`
+* Restoring CRS information to enable geospatial analysis using `rioxarray`
+* Creating and customizing true and false color image maps with `matplotlib`
 
 *Environmental Justice Analysis*:
 
-* Spatially joining datasets to find census tracts intersecting the fire perimeters
-* Geometric clipping to isolate census tracts within the fire perimeters
-* Plotting multiple datasets to visualize socioeconomic disparities across both fire areas
+* Spatially joining datasets to find census tracts intersecting the fire perimeters using `gpd.sjoin()`
+* Geometric clipping with `gpd.clip()` to isolate census tracts within the fire perimeters
+* Creating maps to visualize socioeconomic disparities across both fire areas
 * Analyzing environmental justice metrics to understand communities affected by the fires 
 
 
@@ -75,6 +76,8 @@ The analysis requires the following packages:
 * `geopandas` - Vector geospatial data handling (shapefiles, geodatabases)
 * `matplotlib` - Data visualization and plotting
 * `xarray` - Multi-dimensional array handling and NetCDF file operations
+* `rioxarray` - Tools for working with geospatial raster data.
+* `contextily` - Retrieves internet map tiles to add basemaps to plots
 
 ## References
 
