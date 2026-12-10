@@ -1,7 +1,8 @@
 # Geospatial & Environmental Justice Analysis of the 2025 Eaton and Palisades Fires
 
 
-![Firefighters responding to Los Angeles wildfires. (Source: [Cal OES News](https://www.news.caloes.ca.gov/a-year-after-the-la-fires-pacific-palisades-and-altadena-communities-recover/))](images/la_fire.jpg)
+
+![Firefighters responding the Los Angeles wildfires.](images/la_fire.jpg){fig-cap="Wildfire damage in the Pacific Palisades following the 2025 Los Angeles fires. Source: Cal OES News."}
 
 
 
