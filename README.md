@@ -1,7 +1,5 @@
 # Geospatial & Environmental Justice Analysis of the 2025 Eaton and Palisades Fires
 
-
-
 <p align="center">
   <img src="images/la_fire.jpg" alt="Wildfire damage in the Pacific Palisades following the 2025 Los Angeles fires." width="100%">
   <br>
